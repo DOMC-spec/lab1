@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title description">
+  <title id="title">Карта учебных веток</title>
+  <desc id="description">В каждой из трёх веток лежит своё решение Visual Studio. В основной ветке находится только навигация.</desc>
+  <rect width="1000" height="320" rx="24" fill="#171620"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#F6F4FF">
+    <text x="44" y="52" font-size="26" font-weight="650">Три ветки лабораторной работы</text>
+    <g transform="translate(0 106)">
+      <rect x="44" y="-30" width="912" height="62" rx="14" fill="#252436"/>
+      <circle cx="76" r="7" fill="#C5ADFF"/>
+      <text x="102" y="7" fill="#DBCAFF" font-family="Consolas, monospace" font-size="21">lab1_1</text>
+      <text x="270" y="7" font-size="21">Сведения о системе</text>
+      <text x="924" y="7" text-anchor="end" fill="#C5C2D5" font-size="18">C++  /  WinAPI</text>
+    </g>
+    <g transform="translate(0 182)">
+      <rect x="44" y="-30" width="912" height="62" rx="14" fill="#252436"/>
+      <circle cx="76" r="7" fill="#6DE0CA"/>
+      <text x="102" y="7" fill="#DBCAFF" font-family="Consolas, monospace" font-size="21">laab1_2</text>
+      <text x="270" y="7" font-size="21">Дома и жилые комплексы</text>
+      <text x="924" y="7" text-anchor="end" fill="#C5C2D5" font-size="18">C#  /  WinForms  /  LocalDB</text>
+    </g>
+    <g transform="translate(0 258)">
+      <rect x="44" y="-30" width="912" height="62" rx="14" fill="#252436"/>
+      <circle cx="76" r="7" fill="#A6A5B6"/>
+      <text x="102" y="7" fill="#DBCAFF" font-family="Consolas, monospace" font-size="21">laab1_3</text>
+      <text x="270" y="7" font-size="21">Пустая форма WH</text>
+      <text x="924" y="7" text-anchor="end" fill="#C5C2D5" font-size="18">C#  /  WinForms</text>
+    </g>
+
+  </g>
+</svg>
